@@ -1,0 +1,6 @@
+{
+  "name": "Universal AI Desktop Assistant",
+  "description": "A local Windows desktop assistant with a floating interface, system tray background service, global shortcut activation, and conversational task workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
